@@ -29,9 +29,9 @@ def format_task(index, task):
 
 def main():
     tasks = []
-    add_task(tasks, "장보기")
-    add_task(tasks, "운동하기")
-    add_task(tasks, "독서하기")
+    add_task(tasks, "Branch 장보기")
+    add_task(tasks, "Branch 운동하기")
+    add_task(tasks, "Branch 독서하기")
 
     tasks[0].done = True  # 완료 표시 예시
 
